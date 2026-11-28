@@ -1,0 +1,16 @@
+{
+  "name": "stocksync-inventory-service",
+  "version": "1.0.1",
+  "description": "StockSync Inventory Microservice",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

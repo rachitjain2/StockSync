@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "@graft/npm-stocksync-inventory-service": "^1.0.1"
+  }
+}
